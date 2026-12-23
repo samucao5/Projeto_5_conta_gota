@@ -1,0 +1,3 @@
+Coloque aqui os dois prints reais do aplicativo feitos no Expo Go:
+- vazio.png
+- com-registros.png
