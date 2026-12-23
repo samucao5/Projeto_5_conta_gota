@@ -1,5 +1,5 @@
 // Gota: aplicativo para acompanhar o consumo de água durante o dia.
-// Etapas E29, E30 e E31 concluídas.
+
 import { useState } from 'react';
 import { FlatList, Image, StyleSheet, Text, View } from 'react-native';
 
